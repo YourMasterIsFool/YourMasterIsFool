@@ -1,222 +1,131 @@
-# Hi, I'm Verrandy Bagus Prasetyo 👋
+<h1 align="center">Hi, I'm Verrandy Bagus Prasetyo! 👋</h1>
 
-### Senior Fullstack Engineer | Rust • Backend Systems • Distributed Systems
-
-I'm a **Software Engineer with 5+ years of experience** building fullstack applications, backend services, data-intensive systems, and scalable processing pipelines.
-
-My current focus is moving deeper into **Rust, backend systems, distributed systems, performance engineering, and production-ready multi-tenant architectures**.
-
-I enjoy working on problems involving **concurrency, large-scale data processing, event-driven systems, system reliability, and infrastructure efficiency**.
-
----
-
-## 🦀 Current Focus
-
-```text
-Rust Backend Engineering
-        │
-        ├── Axum
-        ├── Tokio / Async Rust
-        ├── SQLx
-        ├── PostgreSQL
-        ├── Redis Streams
-        ├── Event-Driven Architecture
-        ├── Distributed Systems
-        ├── Multi-Tenant Systems
-        └── Performance Engineering
-```
-
-Currently exploring the design of a **multi-tenant SaaS platform in Rust**, with a focus on scalable backend architecture, realtime workloads, payments, event processing, and production reliability.
-
----
-
-## 🚀 Engineering Highlights
-
-* 🦀 Built **Rust-based data processing pipelines** using Axum, Tokio, and SQLx.
-* ⚡ Designed systems capable of processing **1M+ records** using streaming, batching, and memory-bounded execution.
-* 📉 Reduced processing time and server resource consumption by **up to 80%**.
-* 🔄 Built distributed asynchronous workers using **Redis Streams & Consumer Groups**.
-* 🏢 Designed reusable processing architecture for **multi-tenant workloads**.
-* 📊 Worked with **OLTP → OLAP ingestion pipelines**, denormalized read models, and large-scale data processing.
-* 📦 Built export pipelines capable of generating **500K+ row Excel files**.
-* 🧱 Experienced with **Clean Architecture, DDD concepts, modular systems, and event-driven architecture**.
-* 👨‍💻 Experience across backend, frontend, data engineering, and infrastructure.
-
----
-
-## 🛠️ Tech Stack
-
-### Systems & Backend
-
-<p>
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Axum-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tokio-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-</p>
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,ts,js,java,python,php" />
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular" />
-</p>
-
-### Database & Messaging
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,rabbitmq" />
-</p>
-
-### Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github" />
-</p>
-
----
-
-## 🧠 Areas I'm Deepening
-
-```text
-Distributed Systems
-├── Event-driven architecture
-├── Idempotency
-├── Message delivery semantics
-├── Backpressure
-├── Distributed workers
-├── Data consistency
-└── Fault tolerance
-
-Performance Engineering
-├── Async concurrency
-├── Memory efficiency
-├── Database performance
-├── Query optimization
-├── Profiling
-├── Load testing
-└── Capacity planning
-
-Production Engineering
-├── Docker
-├── Kubernetes
-├── Observability
-├── CI/CD
-├── Reliability
-└── Infrastructure cost optimization
-```
-
----
-
-## 🏗️ Architecture & Engineering Interests
-
-* 🦀 Rust for production backend systems
-* ⚡ High-performance backend services
-* 🌐 Distributed systems
-* 🏢 Multi-tenant SaaS architecture
-* 📡 Event-driven architecture
-* 🔄 Async workers & background processing
-* 🗄️ PostgreSQL performance & data modeling
-* 📊 OLTP / OLAP architecture
-* 🚀 Performance & capacity engineering
-* ☁️ Cloud-native architecture
-* 🔐 Secure backend systems
-
----
-
-## 💼 Selected Experience
-
-### Backend & Data Platform Engineering
-
-Designed and implemented reusable backend infrastructure for:
-
-* Multi-tenant data processing
-* Import/export pipelines
-* Distributed background workers
-* Enterprise HR systems
-* Recruitment platforms
-* Organization management systems
-* Data ingestion pipelines
-* Large Excel/CSV exports
-* OLTP-to-OLAP synchronization
-
-### Fullstack Engineering
-
-Production experience with:
-
-```text
-React / Next.js / Vue / Angular
-              │
-              ▼
-     REST APIs / Backend
-              │
-              ▼
-Rust / NestJS / Spring Boot / Laravel
-              │
-              ▼
-PostgreSQL / MySQL / MongoDB / Redis
-```
-
----
-
-## 🔬 Engineering Philosophy
-
-I prefer understanding **why a system works** instead of only knowing how to use a framework.
-
-My main interests are systems where engineering decisions directly affect:
-
-```text
-Performance
-Reliability
-Scalability
-Maintainability
-Infrastructure Cost
-```
-
-I am particularly interested in building software that remains predictable under high concurrency and large workloads.
-
----
-
-## 📈 GitHub Stats
-
-> Replace `YOUR_GITHUB_USERNAME` below with your actual GitHub username.
+<h3 align="center">
+  Senior Fullstack Engineer | Rust • Backend Systems • Distributed Systems
+</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" />
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&style=flat-square" />
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+## 💻 About Me
+
+I'm a **Senior Fullstack Engineer with 5+ years of experience** building backend systems, web applications, data platforms, and production services.
+
+My current focus is moving deeper into **Rust, backend systems, distributed systems, and performance engineering**.
+
+I enjoy building systems that involve concurrency, asynchronous processing, large-scale data workloads, multi-tenancy, and production reliability.
+
+- 🦀 Currently focused on **Rust Backend Engineering**
+- ⚡ Exploring **Distributed Systems & Performance Engineering**
+- 🏗️ Building scalable **Multi-Tenant SaaS architectures**
+- 🔄 Experienced with **Event-Driven Architecture & Distributed Workers**
+- 📊 Interested in **OLTP / OLAP & Data Platforms**
+- ☁️ Learning deeper **Cloud Native & Production Engineering**
+- 💬 Ask me about **Rust, Backend Systems, PostgreSQL, Redis, or System Design**
+
+---
+
+## 🛠️ Skills & Tools
+
+### 🦀 Backend & Systems
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true" />
+
+![Rust](https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Axum](https://img.shields.io/badge/AXUM-222222?style=for-the-badge&logo=rust&logoColor=white)
+![Tokio](https://img.shields.io/badge/TOKIO-463B8B?style=for-the-badge&logo=rust&logoColor=white)
+![SQLx](https://img.shields.io/badge/SQLX-2F5F8F?style=for-the-badge&logo=rust&logoColor=white)
+
+![NestJS](https://img.shields.io/badge/NESTJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Laravel](https://img.shields.io/badge/LARAVEL-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+
 </p>
 
----
-
-## 🤝 Connect With Me
-
-<p>
-  <a href="https://linkedin.com/in/verrandy23">
-    <img src="https://img.shields.io/badge/LinkedIn-Verrandy_Bagus_Prasetyo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="mailto:verrandyb@gmail.com">
-    <img src="https://img.shields.io/badge/Email-verrandyb%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
+### 💻 Languages
 
 <p align="center">
-  <b>🦀 Building reliable systems. Learning Rust deeply. Thinking beyond CRUD.</b>
+
+![Rust](https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
 </p>
+
+### 🎨 Frontend
+
+<p align="center">
+
+![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue](https://img.shields.io/badge/VUE.JS-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/ANGULAR-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+
+</p>
+
+### 🗄️ Database & Messaging
+
+<p align="center">
+
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RABBITMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+
+</p>
+
+### ☁️ Infrastructure & DevOps
+
+<p align="center">
+
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/KUBERNETES-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</p>
+
+---
+
+## ⚙️ Engineering Focus
+
+<p align="center">
+
+![Distributed Systems](https://img.shields.io/badge/DISTRIBUTED_SYSTEMS-111827?style=for-the-badge)
+![Performance Engineering](https://img.shields.io/badge/PERFORMANCE_ENGINEERING-DC2626?style=for-the-badge)
+![Multi Tenant](https://img.shields.io/badge/MULTI--TENANT_SAAS-7C3AED?style=for-the-badge)
+![Event Driven](https://img.shields.io/badge/EVENT--DRIVEN_ARCHITECTURE-0891B2?style=for-the-badge)
+![Async](https://img.shields.io/badge/ASYNC_PROCESSING-059669?style=for-the-badge)
+![Data Platform](https://img.shields.io/badge/DATA_PLATFORM-EA580C?style=for-the-badge)
+
+</p>
+
+---
+
+## 🚀 Engineering Experience
+
+```text
+Backend Systems
+│
+├── Rust / Axum / Tokio / SQLx
+├── NestJS / TypeScript
+├── Java / Spring Boot
+├── Laravel / PHP
+│
+├── PostgreSQL
+├── Redis Streams
+├── RabbitMQ
+│
+├── Distributed Workers
+├── Event-Driven Systems
+├── Multi-Tenant Architecture
+│
+└── Data Processing Pipelines
