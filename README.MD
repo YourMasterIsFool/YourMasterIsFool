@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Verrandy Bagus Prasetyo! 👋</h1>
 
 <h3 align="center">
-  Senior Full-Stack Engineer | Rust | Backend & Distributed Systems | Performance Engineering
+  Senior Full-Stack Engineer | Rust & Backend Systems | Distributed Systems | Performance & Scalability Engineering
 </h3>
 
 <p align="center">
