@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Verrandy Bagus Prasetyo! 👋</h1>
 
 <h3 align="center">
-  Senior Fullstack Engineer | Rust • Backend Systems • Distributed Systems
+  Senior Full-Stack Engineer | Rust | Backend & Distributed Systems | Performance Engineering
 </h3>
 
 <p align="center">
@@ -12,18 +12,19 @@
 
 ## 💻 About Me
 
-I'm a **Senior Fullstack Engineer with 5+ years of experience** building backend systems, web applications, data platforms, and production services.
+I'm a **Senior Full-Stack Engineer with 5+ years of experience** building backend systems, web applications, data platforms, and production services.
 
-My current focus is moving deeper into **Rust, backend systems, distributed systems, and performance engineering**.
+My current focus is growing deeper in **Rust, backend systems, distributed systems, and performance engineering**, while developing my skills in **solution architecture**.
 
-I enjoy building systems that involve concurrency, asynchronous processing, large-scale data workloads, multi-tenancy, and production reliability.
+I enjoy building systems involving concurrency, asynchronous processing, large-scale data workloads, multi-tenancy, and production reliability.
 
-- 🦀 Currently focused on **Rust Backend Engineering**
+- 🦀 Focused on **Rust Backend Engineering**
 - ⚡ Exploring **Distributed Systems & Performance Engineering**
 - 🏗️ Building scalable **Multi-Tenant SaaS architectures**
 - 🔄 Experienced with **Event-Driven Architecture & Distributed Workers**
 - 📊 Interested in **OLTP / OLAP & Data Platforms**
-- ☁️ Learning deeper **Cloud Native & Production Engineering**
+- ☁️ Learning more about **Cloud-Native & Production Engineering**
+- 🧩 Developing my skills in **Solution Architecture**
 - 💬 Ask me about **Rust, Backend Systems, PostgreSQL, Redis, or System Design**
 
 ---
@@ -105,6 +106,7 @@ I enjoy building systems that involve concurrency, asynchronous processing, larg
 ![Event Driven](https://img.shields.io/badge/EVENT--DRIVEN_ARCHITECTURE-0891B2?style=for-the-badge)
 ![Async](https://img.shields.io/badge/ASYNC_PROCESSING-059669?style=for-the-badge)
 ![Data Platform](https://img.shields.io/badge/DATA_PLATFORM-EA580C?style=for-the-badge)
+![Solution Architecture](https://img.shields.io/badge/SOLUTION_ARCHITECTURE-2563EB?style=for-the-badge)
 
 </p>
 
@@ -127,5 +129,6 @@ Backend Systems
 ├── Distributed Workers
 ├── Event-Driven Systems
 ├── Multi-Tenant Architecture
+├── Performance Engineering
 │
 └── Data Processing Pipelines
